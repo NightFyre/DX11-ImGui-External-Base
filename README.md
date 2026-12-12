@@ -4,8 +4,6 @@ Basic DX11 External Base w/ Dear ImGui
 
 ## Usage Examples
 [Elden Ring External](https://github.com/NightFyre/exELDENRING-offline)  
-[Bodycam External](https://github.com/xCENTx/Bodycam-External)  
-[Peak53 External](https://github.com/xCENTx/Peak53-External)  
 [Battlefield 4 External](https://github.com/xCENTx/BF4-External)  
 
 ## External Library Credits
